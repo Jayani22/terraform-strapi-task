@@ -1,14 +1,13 @@
-# Terraform EC2 with Strapi
+# Terraform EC2 + Strapi Deployment
 
-## Overview
-This project provisions an AWS EC2 instance using Terraform modules and deploys a Strapi application on it.
+This project provisions an AWS EC2 instance using Terraform with a module-based structure
+and deploys a Strapi application on the EC2 instance.
 
 ## What was done
-- Created modular Terraform structure
-- Generated and managed SSH key pair via Terraform
-- Provisioned EC2 instance using Terraform
-- Connected via SSH using MobaXterm
-- Installed node.js
-- Deployed Stripe on EC2
+- Provisioned EC2 using Terraform modules
+- Generated and managed SSH key (.pem) via Terraform
+- Connected to EC2 using SSH
+- Installed Node.js and deployed Strapi
 - Resolved disk and memory limitations
-- Accessed Strapi via public IP
+- Accessed Strapi using EC2 public IP and port 1337
+
