@@ -1,5 +1,5 @@
 variable "ami_id" {
-    default = "ami-0220d79f3f480ecf5"
+    default = "ami-0532be01f26a3de55"
     type        = string
     description = "Amazon Linux AMI"
 }

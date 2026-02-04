@@ -5,7 +5,10 @@ This project provisions an AWS EC2 instance using Terraform modules and deploys 
 
 ## What was done
 - Created modular Terraform structure
-- Provisioned EC2 instance using Terraform
 - Generated and managed SSH key pair via Terraform
-- Configured security group for SSH and Strapi
-- Deployed Strapi on EC2
+- Provisioned EC2 instance using Terraform
+- Connected via SSH using MobaXterm
+- Installed node.js
+- Deployed Stripe on EC2
+- Resolved disk and memory limitations
+- Accessed Strapi via public IP
